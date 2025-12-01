@@ -1,0 +1,1 @@
+Cloud-safe Streamlit app retraining model on startup.
